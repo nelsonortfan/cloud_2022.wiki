@@ -1,5 +1,5 @@
 ### [Home](Home)
 
 ### Entrega 1
-* [Arquitectura](Arquitectura)
+* [Arquitectura, conclusiones y consideraciones](Arquitectura, conclusiones y consideraciones)
 * [Documentación Endpoints](Documentación-Endpoints)
