@@ -11,3 +11,6 @@
 
 ### Entrega 4
 * [Arquitectura, conclusiones y consideraciones](Entrega4)
+
+### Entrega 5
+* [Arquitectura, conclusiones y consideraciones](Entrega5)
